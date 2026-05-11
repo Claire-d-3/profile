@@ -1,0 +1,112 @@
+body {
+background-color: #fffaeb;
+color: rgb(29, 28, 28);
+font-family: Quicksand;
+font-size: 20px;
+
+}
+
+h1, h2 {
+ color: #3C5A14;
+ font-family: Cormorant Garamond;
+ line-height: normal;
+}
+
+h3 {
+color: #3C5A14;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 60px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 30px;
+}
+
+button {
+  background-color: rgb(243, 237, 237);
+  font-family: Quicksand;
+  font-size: 18px;
+  padding: 12px 24px;
+  border-radius: 25px;
+  box-shadow: none;
+  border: none;
+  margin-bottom: 40px;
+}
+
+a {
+  color: #7E6551;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: rgb(120, 43, 43);
+  text-decoration: underline;
+}
+
+.card-white {
+  background-color: white;
+  padding: 30px;
+  max-width: 1000px;
+  width: 90%;
+  margin: 30px auto;
+  border-radius: 25px;
+  text-align: center;
+}
+
+.container-align {
+  max-width: 900px;
+  width: 90%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.image-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.list-inline {
+
+  padding: 0px 40px;
+  list-style: none;
+  padding-left: 40px;
+}
+
+.list-inline li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+#button-orange {
+  color: rgb(221, 61, 3);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#button-orange:hover {
+ color: rgb(120, 43, 43);
+text-decoration: none;
+}
+
+@media (max-width: 960px) {
+  .container-align {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container-align {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container-align {
+    width: 300px;
+  }
+}
